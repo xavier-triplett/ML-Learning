@@ -25,8 +25,10 @@ UDL = *Understanding Deep Learning* by Simon Prince. Chapter numbers are unverif
 - [x] Check whether AI Safety Camp 2027 applications are still open: https://www.aisafety.camp/
 - [ ] Set up Python with uv, Jupyter, and Google Colab: https://docs.astral.sh/uv/getting-started/installation/ · https://colab.research.google.com/
 - [x] Create a public GitHub repo for your learning log, write entry #1: https://github.com/new
-- [ ] UDL ch. 1 and ch. 2 (supervised learning); run the ch. 2 notebook: https://github.com/udlbook/udlbook
-- [ ] BlueDot's short intro course (prerequisite for Technical AI Safety): https://bluedot.org/courses
+- [x] UDL ch. 1: https://github.com/udlbook/udlbook
+- [ ] UDL ch. 2 (supervised learning); run the ch. 2 notebook: https://github.com/udlbook/udlbook
+- [ ] Run the ch. 2 notebook: https://github.com/udlbook/udlbook
+- [ ] BlueDot's short intro course (prerequisite for Technical AI Safety): https://bluedot.org/courses/future-of-ai/1/1
 - [ ] Karpathy lecture 1, micrograd, first half, coding along: https://karpathy.ai/zero-to-hero.html
 - [x] Put Dec 16, Jan 10 and Jan 13 in your calendar
 
@@ -42,7 +44,7 @@ UDL = *Understanding Deep Learning* by Simon Prince. Chapter numbers are unverif
 - [ ] UDL ch. 4 (deep networks) and ch. 5 (loss functions)
 - [ ] Karpathy lecture 2: makemore part 1
 - [ ] Skim the SPAR project list (opens Dec 16), star 2 to 3 projects: https://sparai.org/
-- [ ] Decide on BlueDot AGI Strategy (optional, apply by Dec 20)
+- [ ] Decide on BlueDot AGI Strategy (optional, apply by Dec 20) https://bluedot.org/courses
 - [ ] Log entry
 
 ## Week 4 · Dec 21 – 27 · Holiday, light
